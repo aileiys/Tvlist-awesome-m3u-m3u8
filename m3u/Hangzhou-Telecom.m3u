@@ -1,0 +1,225 @@
+#EXTM3U
+#EXTINF:-1 group-title="央视",CCTV1综合
+rtp://233.50.201.118:5140
+#EXTINF:-1 group-title="央视",CCTV2财经
+rtp://233.50.201.119:5140
+#EXTINF:-1 group-title="央视",CCTV3综艺
+rtp://233.50.201.196:5140
+#EXTINF:-1 group-title="央视",CCTV4中文国际
+rtp://233.50.200.101:5140
+#EXTINF:-1 group-title="央视",CCTV5体育
+rtp://233.50.201.197:5140
+#EXTINF:-1 group-title="央视",CCTV5+体育赛事
+rtp://233.50.201.220:5140
+#EXTINF:-1 group-title="央视",CCTV6电影
+rtp://233.50.201.198:5140
+#EXTINF:-1 group-title="央视",CCTV7国防军事
+rtp://233.50.201.120:5140
+#EXTINF:-1 group-title="央视",CCTV8电视剧
+rtp://233.50.201.199:5140
+#EXTINF:-1 group-title="央视",CCTV9纪录
+rtp://233.50.201.121:5140
+#EXTINF:-1 group-title="央视",CCTV10科教
+rtp://233.50.201.122:5140
+#EXTINF:-1 group-title="央视",CCTV11戏曲
+rtp://233.50.200.132:5140
+#EXTINF:-1 group-title="央视",CCTV12社会与法
+rtp://233.50.201.123:5140
+#EXTINF:-1 group-title="央视",CCTV13新闻
+rtp://233.50.201.246:5140
+#EXTINF:-1 group-title="央视",CCTV14少儿
+rtp://233.50.201.124:5140
+#EXTINF:-1 group-title="央视",CCTV15音乐
+rtp://233.50.200.133:5140
+#EXTINF:-1 group-title="央视",CCTV16奥林匹克
+rtp://233.50.201.192:5140
+#EXTINF:-1 group-title="央视",CCTV17农业农村
+rtp://233.50.200.113:5140
+#EXTINF:-1 group-title="央视",环球奇观
+rtp://233.50.201.222:5140
+#EXTINF:-1 group-title="4K超高清",CCTV-4K
+rtp://233.50.202.110:5140
+#EXTINF:-1 group-title="4K超高清",CCTV16奥林匹克4K
+rtp://233.50.201.63:5140
+#EXTINF:-1 group-title="4K超高清",北京卫视4K
+rtp://233.50.202.100:5140
+#EXTINF:-1 group-title="4K超高清",广东卫视4K
+rtp://233.50.202.101:5140
+#EXTINF:-1 group-title="4K超高清",深圳卫视4K
+rtp://233.50.202.102:5140
+#EXTINF:-1 group-title="4K超高清",浙江卫视4K
+rtp://233.50.202.104:5140
+#EXTINF:-1 group-title="4K超高清",东方卫视4K
+rtp://233.50.202.105:5140
+#EXTINF:-1 group-title="4K超高清",湖南卫视4K
+rtp://233.50.202.106:5140
+#EXTINF:-1 group-title="4K超高清",江苏卫视4K
+rtp://233.50.202.107:5140
+#EXTINF:-1 group-title="4K超高清",四川卫视4K
+rtp://233.50.202.109:5140
+#EXTINF:-1 group-title="4K超高清",山东卫视4K
+rtp://233.50.202.108:5140
+#EXTINF:-1 group-title="4K超高清",多彩文体4K
+rtp://233.50.200.52:5140
+#EXTINF:-1 group-title="4K超高清",BesTV-1
+rtp://233.50.200.182:5140
+#EXTINF:-1 group-title="4K超高清",BesTV-2
+rtp://233.50.200.183:5140
+#EXTINF:-1 group-title="4K超高清",BesTV-3
+rtp://233.50.200.185:5140
+#EXTINF:-1 group-title="卫视",浙江卫视
+rtp://233.50.201.100:5140
+#EXTINF:-1 group-title="卫视",深圳卫视
+rtp://233.50.201.101:5140
+#EXTINF:-1 group-title="卫视",广东卫视
+rtp://233.50.201.102:5140
+#EXTINF:-1 group-title="卫视",湖南卫视
+rtp://233.50.201.103:5140
+#EXTINF:-1 group-title="卫视",天津卫视
+rtp://233.50.201.104:5140
+#EXTINF:-1 group-title="卫视",山东卫视
+rtp://233.50.201.105:5140
+#EXTINF:-1 group-title="卫视",江苏卫视
+rtp://233.50.201.106:5140
+#EXTINF:-1 group-title="卫视",北京卫视
+rtp://233.50.201.107:5140
+#EXTINF:-1 group-title="卫视",纪实科教
+rtp://233.50.202.34:5140
+#EXTINF:-1 group-title="卫视",四川卫视
+rtp://233.50.201.139:5140
+#EXTINF:-1 group-title="卫视",河北卫视
+rtp://233.50.201.140:5140
+#EXTINF:-1 group-title="卫视",辽宁卫视
+rtp://233.50.201.141:5140
+#EXTINF:-1 group-title="卫视",贵州卫视
+rtp://233.50.201.142:5140
+#EXTINF:-1 group-title="卫视",重庆卫视
+rtp://233.50.201.143:5140
+#EXTINF:-1 group-title="卫视",河南卫视
+rtp://233.50.201.144:5140
+#EXTINF:-1 group-title="卫视",江西卫视
+rtp://233.50.201.145:5140
+#EXTINF:-1 group-title="卫视",东南卫视
+rtp://233.50.201.146:5140
+#EXTINF:-1 group-title="卫视",安徽卫视
+rtp://233.50.201.113:5140
+#EXTINF:-1 group-title="卫视",湖北卫视
+rtp://233.50.201.114:5140
+#EXTINF:-1 group-title="卫视",黑龙江卫视
+rtp://233.50.201.115:5140
+#EXTINF:-1 group-title="卫视",东方卫视
+rtp://233.50.201.125:5140
+#EXTINF:-1 group-title="卫视",甘肃卫视
+rtp://233.50.200.163:5140
+#EXTINF:-1 group-title="卫视",海南卫视
+rtp://233.50.200.165:5140
+#EXTINF:-1 group-title="卫视",广西卫视
+rtp://233.50.200.136:5140
+#EXTINF:-1 group-title="卫视",云南卫视
+rtp://233.50.200.115:5140
+#EXTINF:-1 group-title="卫视",吉林卫视
+rtp://233.50.200.164:5140
+#EXTINF:-1 group-title="卫视",三沙卫视
+rtp://233.50.200.175:5140
+#EXTINF:-1 group-title="卫视",内蒙古卫视
+rtp://233.50.201.148:5140
+#EXTINF:-1 group-title="卫视",青海卫视
+rtp://233.50.201.65:5140
+#EXTINF:-1 group-title="卫视",西藏卫视
+rtp://233.50.202.43:5140
+#EXTINF:-1 group-title="卫视",陕西卫视
+rtp://233.50.201.59:5140
+#EXTINF:-1 group-title="卫视",兵团卫视
+rtp://233.50.202.44:5140
+#EXTINF:-1 group-title="卫视",山西卫视
+rtp://233.50.201.51:5140
+#EXTINF:-1 group-title="卫视",宁夏卫视
+rtp://233.50.202.45:5140
+#EXTINF:-1 group-title="卫视",新疆卫视
+rtp://233.50.202.46:5140
+#EXTINF:-1 group-title="卫视",中国教育1台
+rtp://233.50.200.169:5140
+#EXTINF:-1 group-title="卫视",中国教育4台
+rtp://233.50.200.174:5140
+#EXTINF:-1 group-title="卫视",凤凰中文
+rtp://233.50.202.35:5140
+#EXTINF:-1 group-title="卫视",凤凰资讯
+rtp://233.50.202.36:5140
+#EXTINF:-1 group-title="卫视",卡酷少儿
+rtp://233.50.202.33:5140
+#EXTINF:-1 group-title="卫视",金鹰卡通
+rtp://233.50.201.73:5140
+#EXTINF:-1 group-title="国际",CGTN
+rtp://233.50.201.126:5140
+#EXTINF:-1 group-title="国际",CGTN西班牙语
+rtp://233.50.201.36:5140
+#EXTINF:-1 group-title="国际",CGTN法语
+rtp://233.50.201.37:5140
+#EXTINF:-1 group-title="国际",CGTN阿拉伯语
+rtp://233.50.201.38:5140
+#EXTINF:-1 group-title="国际",CGTN俄罗斯语
+rtp://233.50.201.39:5140
+#EXTINF:-1 group-title="地方",钱江频道
+rtp://233.50.201.132:5140
+#EXTINF:-1 group-title="地方",浙江经济生活
+rtp://233.50.201.133:5140
+#EXTINF:-1 group-title="地方",浙江教科影视
+rtp://233.50.201.134:5140
+#EXTINF:-1 group-title="地方",浙江民生休闲
+rtp://233.50.201.136:5140
+#EXTINF:-1 group-title="地方",浙江公共新闻
+rtp://233.50.201.137:5140
+#EXTINF:-1 group-title="地方",浙江少儿
+rtp://233.50.201.138:5140
+#EXTINF:-1 group-title="地方",之江纪录
+rtp://233.50.202.25:5140
+#EXTINF:-1 group-title="杭州本地",杭州1综合
+rtp://233.50.201.173:5140
+#EXTINF:-1 group-title="杭州本地",杭州2明珠
+rtp://233.50.201.174:5140
+#EXTINF:-1 group-title="杭州本地",杭州3生活
+rtp://233.50.201.175:5140
+#EXTINF:-1 group-title="杭州本地",杭州4影视
+rtp://233.50.201.176:5140
+#EXTINF:-1 group-title="杭州本地",杭州5青少
+rtp://233.50.201.177:5140
+#EXTINF:-1 group-title="地方",临平新闻
+rtp://233.50.202.32:5140
+#EXTINF:-1 group-title="地方",余杭新闻
+rtp://233.50.201.159:5140
+#EXTINF:-1 group-title="地方",宁波1新闻
+rtp://233.50.201.168:5140
+#EXTINF:-1 group-title="地方",宁波2经济
+rtp://233.50.201.178:5140
+#EXTINF:-1 group-title="地方",宁波3文体
+rtp://233.50.201.179:5140
+#EXTINF:-1 group-title="地方",宁波4影视
+rtp://233.50.201.180:5140
+#EXTINF:-1 group-title="地方",温州新闻综合
+rtp://233.50.201.87:5140
+#EXTINF:-1 group-title="地方",温州经济科技
+rtp://233.50.202.23:5140
+#EXTINF:-1 group-title="地方",温州都市生活
+rtp://233.50.202.24:5140
+#EXTINF:-1 group-title="地方",绍兴新闻综合
+rtp://233.50.201.156:5140
+#EXTINF:-1 group-title="地方",湖州新闻综合
+rtp://233.50.201.158:5140
+#EXTINF:-1 group-title="地方",金华新闻综合
+rtp://233.50.201.161:5140
+#EXTINF:-1 group-title="地方",丽水新闻综合
+rtp://233.50.201.162:5140
+#EXTINF:-1 group-title="地方",嘉兴新闻综合
+rtp://233.50.201.163:5140
+#EXTINF:-1 group-title="地方",桐乡新闻综合
+rtp://233.50.201.169:5140
+#EXTINF:-1 group-title="地方",衢州新闻综合
+rtp://233.50.202.11:5140
+#EXTINF:-1 group-title="地方",衢州公共
+rtp://233.50.202.12:5140
+#EXTINF:-1 group-title="付费",快乐垂钓
+rtp://233.50.201.109:5140
+#EXTINF:-1 group-title="其他",第一财经
+rtp://233.50.200.125:5140
+#EXTINF:-1 group-title="其他",生态环境
+rtp://233.50.202.103:5140
